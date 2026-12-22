@@ -1,5 +1,7 @@
 #include<stdio.h>
 
 int main(void){
-    printf("Hello World!\n");
+    char name[] = "Pratheek";
+    printf("Hello %s!\n", name);
+    return 0;
 }
